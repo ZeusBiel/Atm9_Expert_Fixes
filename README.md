@@ -1,1 +1,1 @@
-# Atm9_Expert_Fixes
+ATM9 Expert Fixes brings targeted fixes and optimizations to All the Mods 9 Expert 0.7.3a. It reduces overhead in JEI and recipe loading, speeds up duplicate recipe detection in Almost Unified, helps reduce stuttering caused by dynamic lights, and updates the Inventory Essentials sorting shortcut to use the native sorting behavior of Sophisticated Backpacks and Sophisticated Storage.
